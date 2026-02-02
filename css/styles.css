@@ -1,0 +1,239 @@
+/* ===== ESTILOS BASE ===== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* ===== ENLACE "SALTAR AL CONTENIDO" ===== */
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 0;
+    background: #2c3e50;
+    color: white;
+    padding: 8px 16px;
+    text-decoration: none;
+    z-index: 100;
+    transition: top 0.3s;
+}
+
+.skip-link:focus {
+    top: 0;
+}
+
+/* ===== HEADER ===== */
+header {
+    background-color: #2c3e50; 
+    padding: 20px 0;
+    text-align: center;
+}
+
+/* ===== NAVEGACIÓN ===== */
+nav {
+    background-color: #34495e; 
+    /* Cambiar nav para usar inline-block con 80% de ancho */
+    display: inline-block;
+    width: 80%;
+    padding: 10px 0;
+    margin: 0 auto;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+/* COMENTADO: Estilo existente para li */
+/*
+li {
+    display: inline-block; 
+    width: 150px; 
+}
+*/
+
+nav li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+    display: inline-block;
+}
+
+nav a:hover {
+    background-color: #1abc9c; 
+}
+
+/* Selector descendente para la imagen en nav (10% de ancho) */
+nav img {
+    width: 10%;
+    height: auto;
+    display: block;
+    margin: 10px auto;
+    border-radius: 5px;
+}
+
+/* ===== TÍTULOS ===== */
+h1 {
+    text-align: center;
+    font-family: 'Georgia', 'Times New Roman', Times, serif;
+    color: #ffffff; 
+    margin: 20px 0;
+}
+
+/* ===== CONTENIDO PRINCIPAL ===== */
+main {
+    background-color: #ecf0f1;
+    font-size: 1.1rem; 
+    padding: 30px;
+    min-height: 400px;
+}
+
+main a {
+    color: #2980b9;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+main a:hover {
+    color: #1abc9c;
+    text-decoration: underline;
+}
+
+/* ===== GRID (para neighborhood.html) ===== */
+.grid {
+    /* Grid de dos columnas con aproximadamente 40% cada una */
+    display: grid;
+    grid-template-columns: 40% 40%;
+    justify-content: center;
+    align-items: center;
+    row-gap: 20px;
+    column-gap: 20px;
+    padding: 20px;
+}
+
+/* Selector descendente para imágenes en la clase grid (100% de ancho) */
+.grid img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 2px solid #bdc3c7;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.grid img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* ===== FLEX (para parks.html) ===== */
+.flex {
+    /* Flexbox para diseño flexible */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 15px;
+    padding: 20px;
+}
+
+.flex img {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px solid #bdc3c7;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.flex img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* ===== PÁRRAFOS ===== */
+p {
+    line-height: 1.8; 
+    margin: 15px 0;
+    color: #333;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: #2c3e50; 
+    padding: 20px 0;
+}
+
+footer p {
+    color: white;
+    text-align: center;
+    padding: 0 20px;
+    margin: 0;
+}
+
+footer a {
+    color: #1abc9c;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* ===== IMÁGENES GENERALES ===== */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+    nav {
+        width: 95%;
+    }
+    
+    nav li {
+        display: block;
+        margin: 10px 0;
+    }
+    
+    .grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    .flex img {
+        width: 150px;
+        height: 120px;
+    }
+    
+    nav img {
+        width: 20%;
+    }
+}
+
+@media (max-width: 480px) {
+    nav {
+        width: 100%;
+    }
+    
+    .flex {
+        justify-content: center;
+    }
+    
+    .flex img {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+    }
+}
